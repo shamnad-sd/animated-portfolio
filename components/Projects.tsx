@@ -50,9 +50,13 @@ export default function Projects() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.1, duration: 0.6 }}
-                            className="group relative"
+                            className="group relative preserve-3d"
+                            whileHover={{ scale: 1.02 }}
                         >
-                            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden mb-6 bg-gradient-to-br from-gray-800 to-gray-900 border border-white/10 shadow-2xl backdrop-blur-sm group-hover:border-white/20 transition-colors">
+                            <div
+                                className="relative aspect-[4/3] rounded-2xl overflow-hidden mb-6 bg-gradient-to-br from-gray-800 to-gray-900 border border-white/10 shadow-2xl backdrop-blur-sm group-hover:border-white/20 transition-all duration-500 transform-gpu"
+                                style={{ transformStyle: 'preserve-3d' }}
+                            >
                                 {/* Placeholder for project image */}
                                 <div className="absolute inset-0 bg-white/5 group-hover:bg-white/10 transition-colors duration-500" />
 

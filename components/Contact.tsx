@@ -1,10 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
+import MagneticButton from "@/components/ui/MagneticButton";
 
 export default function Contact() {
     return (
-        <section className="relative bg-[#0a0a0a] py-32 px-4 md:px-12 z-20 text-white">
+        <section className="relative bg-[#0a0a0a] py-32 px-4 md:px-12 z-20 text-white" id="contact">
             <div className="max-w-4xl mx-auto text-center">
 
                 <motion.div
@@ -13,9 +14,9 @@ export default function Contact() {
                     viewport={{ once: true }}
                     transition={{ duration: 0.8 }}
                 >
-                    <h2 className="text-4xl md:text-6xl font-bold mb-6">Let's work together.</h2>
+                    <h2 className="text-4xl md:text-6xl font-bold mb-6">Let&apos;s work together.</h2>
                     <p className="text-xl text-gray-400 mb-16">
-                        Have a project in mind? I'd love to hear from you.
+                        Have a project in mind? I&apos;d love to hear from you.
                     </p>
                 </motion.div>
 
@@ -68,12 +69,14 @@ export default function Contact() {
                         />
                     </div>
 
-                    <button
-                        type="submit"
-                        className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-5 rounded-xl transition-colors duration-300"
-                    >
-                        Send Message
-                    </button>
+                    <MagneticButton className="w-full">
+                        <button
+                            type="submit"
+                            className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-5 rounded-xl transition-colors duration-300"
+                        >
+                            Send Message
+                        </button>
+                    </MagneticButton>
                 </motion.form>
 
             </div>

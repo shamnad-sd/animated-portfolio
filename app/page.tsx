@@ -14,6 +14,10 @@ export default function Home() {
       <Navbar />
       <ScrollyCanvas />
 
+      <section id="about">
+        <About />
+      </section>
+
       <section id="skills">
         <Skills />
       </section>
@@ -26,10 +30,6 @@ export default function Home() {
 
       <section id="projects">
         <Projects />
-      </section>
-
-      <section id="about">
-        <About />
       </section>
 
       <CVDownload />

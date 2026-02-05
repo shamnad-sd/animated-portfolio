@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import TextReveal from "@/components/ui/TextReveal";
 
 const stats = [
     { label: "Years Experience", value: "5+", color: "bg-blue-500" },
@@ -25,9 +26,9 @@ export default function Achievements() {
                         >
                             <div className={`absolute top-0 left-0 w-full h-1 ${stat.color} opacity-50 group-hover:opacity-100 transition-opacity`} />
 
-                            <h3 className="text-5xl md:text-6xl font-bold mb-2 tracking-tighter">
-                                {stat.value}
-                            </h3>
+                            <div className="flex justify-center mb-2">
+                                <TextReveal text={stat.value} className="text-5xl md:text-6xl font-bold tracking-tighter" />
+                            </div>
                             <p className="text-gray-400 uppercase tracking-widest text-xs md:text-sm">
                                 {stat.label}
                             </p>
